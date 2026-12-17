@@ -25,12 +25,15 @@
                 <ComboBoxItem Content="Csípős"/>
             </ComboBox>
             <Label Content="Feltétek:" FontSize="20" FontWeight="Bold" />
-            <CheckBox x:Name="sajt" Content="Extra Sajt" Margin="5" Width="100"/>
+            <CheckBox x:Name="sajt" Content="ExtraSajt(500FT)" Margin="5" Width="105"/>
+            <CheckBox x:Name="udito" Content="Üdítő (500FT)" Margin="10" Width="100"/>
+            <CheckBox x:Name="laktoz" Content="Laktózmentes (1000FT)" Margin="10" Width="150"/>
             <Button Content="Hozzáadás" Width="100" Click="hozzaad"/>
         </StackPanel>
         <StackPanel Grid.Column="1">
             <DataGrid x:Name="dataGrid" Height="700"/>
             <Button Content="Rendelés leadása" Width="150" Margin="10" Click="rendelesLead"/>
+            <Button Content="Rendelés törlése" Width="150" Margin="10" Click="rendelestorlese"/>
         </StackPanel>
     </Grid>
 </Window>
