@@ -42,8 +42,11 @@ namespace pizzarendeleswpf
                 tetel += "50cm-es pizza ";
             else
                 tetel+= "Nincs pizza méret kiválasztva.";
-            pizzák.Add(new Pizza(tetel));
+            tetel += " " +alap.Text + " alap, ";
+            if(sajt.IsChecked==true)
+                tetel += "extra sajttal";
 
+            pizzák.Add(new Pizza(tetel));
             dataGrid.ItemsSource = pizzák;
             dataGrid.Items.Refresh();
         }
