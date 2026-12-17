@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pizzarendeleswpf", "pizzarendeleswpf\pizzarendeleswpf.csproj", "{F24006BE-1122-4833-9512-FE7C7E6115D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F24006BE-1122-4833-9512-FE7C7E6115D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F24006BE-1122-4833-9512-FE7C7E6115D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F24006BE-1122-4833-9512-FE7C7E6115D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F24006BE-1122-4833-9512-FE7C7E6115D4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF962723-6D11-47AF-99D0-D4B001601A26}
+	EndGlobalSection
+EndGlobal
